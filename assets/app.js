@@ -5,7 +5,7 @@
  *
  * Example: "https://apps.microsoft.com/detail/9NXXXXXXXXXX"
  */
-const STORE_URL = "";
+const STORE_URL = "https://apps.microsoft.com/store/detail/9NK1WH5Z37TX?cid=DevShareMCLPCS";
 
 const STORE_SEARCH_FALLBACK = "https://apps.microsoft.com/search?query=Active%20Clipper";
 
