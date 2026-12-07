@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Add the deployed site URL as a Sitemap line after publishing, for example:
+# Sitemap: https://example.com/sitemap.xml
