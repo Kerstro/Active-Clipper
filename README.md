@@ -10,7 +10,6 @@ A static marketing site for Active Clipper. It describes the app, links to the M
 - `assets/app.js` — Store link configuration and small page behavior
 - `assets/icon.png` — app icon used in the page and favicon
 - `assets/og-image.png` — 1200 × 630 social preview image
-- `assets/microsoft-store-logo-300.png` — 300 × 300 logo for the Partner Center listing
 - `robots.txt` — crawler permissions
 
 ## Set the Store link
